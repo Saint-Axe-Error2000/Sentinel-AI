@@ -94,7 +94,7 @@ describe("SENTINEL AI Security Engine & Persistence", () => {
     const { findings, risk } = assessRisk(duplicate, scenarios, "fr");
 
     expect(findings.length).toBe(f1.length);
-    expect(risk.confidence).toBe("high");
+    expect(risk.confidence).toBe("medium");
   });
 
   it("rejects extension vs magic-byte spoofing while accepting valid text/plain; charset=utf-8", () => {

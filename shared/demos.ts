@@ -26,6 +26,7 @@ export const DEMO_SCENARIOS: DemoScenario[] = [
       "Detects potential transfer alert spoofing, artificial urgency demanding immediate goods release, and suspicious link.",
     payload: {
       submissionType: "text",
+      url: "",
       language: "fr",
       isDemoData: true,
       demoScenarioId: "demo-a-fake-momo",
@@ -48,6 +49,7 @@ export const DEMO_SCENARIOS: DemoScenario[] = [
       "Correlates unrealistic reward lure, urgency, and lookalike domain targeting a regional operator.",
     payload: {
       submissionType: "text",
+      url: "",
       language: "fr",
       isDemoData: true,
       demoScenarioId: "demo-b-reward-phish",
@@ -69,6 +71,7 @@ export const DEMO_SCENARIOS: DemoScenario[] = [
       "Identifies atypical recruitment promise paired with upfront application fee demand.",
     payload: {
       submissionType: "incident_report",
+      url: "",
       language: "fr",
       isDemoData: true,
       demoScenarioId: "demo-c-fake-job",
@@ -117,6 +120,7 @@ export const DEMO_SCENARIOS: DemoScenario[] = [
       "Does not flag as malicious merely for mentioning Mobile Money and Cameroon.",
     payload: {
       submissionType: "text",
+      url: "",
       language: "fr",
       isDemoData: true,
       demoScenarioId: "demo-e-benign",
