@@ -81,9 +81,7 @@ const MESSAGE_RULES: PatternRule[] = [
     weight: 22,
     minMatches: 2,
     patterns: [
-      /\b(vous avez reçu|vous avez recu|paiement en attente|validation marchande|montant sera annulé|remettez le colis|livreur)\b/i,
-      /\b(confirmez.*paiement|release the goods|pending payment|merchant verification)\b/i,
-      /\b(fcfa|xaf|momo|orange\s?money|transfert)\b/i,
+      /\b(paiement en attente|validation marchande|montant sera annulé|remettez le colis|livreur)\b/i,
     ],
   },
   {
